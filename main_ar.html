@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENCS3320-My Simple Webserver 26/27</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#homePage" class="brand">
+            <span class="brand-icon">✦</span>
+            Net<span>Connect</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#homePage">الرئيسية</a>
+            <a href="#about">عن المشروع</a>
+            <a href="#team">فريقنا</a>
+            <a href="#caching">التخزين المؤقت</a>
+            <a href="main_en.html">English</a>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" type="button"
+            aria-label="Toggle color theme" onclick="toggleTheme()">
+            <span id="themeIcon">☾</span>
+            <span id="themeText">الوضع الداكن</span>
+        </button>
+    </nav>
+
+
+    <!-- Main Home Page -->
+    <main id="homePage">
+
+        <!-- Hero -->
+        <header class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow"><img class="uni-logo" src="images/birzeit.png" alt="Birzeit University logo">BIRZEIT UNIVERSITY · ENCS3320 · 2026/2027</span>
+
+                <h1>
+                    <span class="welcome-text gradient-text">أهلاً بكم في مساقنا</span>
+                    <span class="blue-text"><strong>شبكات الحاسوب، هذا خادم ويب بسيط</strong></span>
+                </h1>
+
+                
+
+                <p>
+                    اكتشفوا عالم شبكات الحاسوب من خلال
+                    مشروع خادم الويب المكتوب بلغة Python. تعرّفوا على فريقنا
+                    وأعمالنا وتقنيات الويب.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#team" class="btn btn-primary">
+                        تعرّفوا على الفريق <span>←</span>
+                    </a>
+                    <a href="#about" class="btn btn-outline">استكشفوا المشروع</a>
+                </div>
+
+                <div class="hero-note">
+                    <span class="note-dot"></span>
+                    مبني ببرمجة المقابس (Sockets) في Python
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <div class="art-center">
+                    <span>🌐</span>
+                    <strong>متصلون</strong>
+                    <small>عبر الشبكات</small>
+                </div>
+                <span class="floating-icon icon-one">✧</span>
+                <span class="floating-icon icon-two">⌘</span>
+                <span class="floating-icon icon-three">♡</span>
+            </div>
+        </header>
+
+
+        <!-- نظرة عامة -->
+        <section class="section" id="about">
+            <div class="section-heading">
+                <span class="eyebrow">عن المشروع</span>
+                <h2>حيث <span class="gradient-text">تتصل</span> التقنية</h2>
+                <p>
+                    تطبيق عملي لخادم ويب باستخدام
+                    Python وبرمجة مقابس TCP.
+                </p>
+            </div>
+
+            <div class="media-grid">
+                <img src="images/logo.png" alt="Network devices connected to a switch">
+                <img src="images/photo.jpg" alt="Server racks in a data center">
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">⌘</div>
+                    <h3>برمجة المقابس</h3>
+                    <p>
+                        إنشاء اتصال TCP بين العملاء
+                        وخادم الويب الخاص بنا.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">⇄</div>
+                    <h3>اتصال HTTP</h3>
+                    <p>
+                        استقبال طلبات HTTP ومعالجة المسارات
+                        وإرجاع الاستجابات المناسبة.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">▧</div>
+                    <h3>التعامل مع الملفات</h3>
+                    <p>
+                        تقديم صفحات HTML وملفات CSS والصور
+                        بنوع المحتوى المناسب.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- Team -->
+        <section class="section team-section" id="team">
+            <div class="section-heading">
+                <span class="eyebrow">صاحبات المشروع</span>
+                <h2>تعرّفوا على <span class="gradient-text">فريقنا</span></h2>
+                <p>
+                    ثلاث طالبات في هندسة الحاسوب
+                    يجمعهن شغف التقنية.
+                </p>
+            </div>
+
+            <div class="team-grid">
+
+                <!-- Bilasan - Left -->
+                <a class="member-card" href="bilasan.html">
+
+                    <div class="portrait-placeholder portrait-lavender">
+                        <img src="images/bilasan.png"
+                             alt="Eng. Bilasan Hajjaj"
+                             style="width:100%; height:100%; object-fit:cover; display:block; border-radius:inherit;">
+                        <small>02</small>
+                    </div>
+
+                    <div class="member-info">
+                        <span class="member-label">عضو الفريق 02</span>
+                        <h3>Eng. Bilasan Hajjaj</h3>
+                        <p>الرقم الجامعي: 1242442</p><p class="skills" dir="ltr">Networking · C/C++ · Java · Python · Verilog · VLSI</p>
+                        <span class="view-profile">عرض الملف <b>←</b></span>
+                    </div>
+                </a>
+
+
+                <!-- Beesan - Center -->
+                <a class="member-card" href="beesan.html">
+
+                    <div class="portrait-placeholder portrait-blue">
+                        <img src="images/beesan.jpg"
+                             alt="Eng. Beesan Abutouq"
+                             style="width:100%; height:100%; object-fit:cover; display:block; border-radius:inherit;">
+                        <small>01</small>
+                    </div>
+
+                    <div class="member-info">
+                        <span class="member-label">عضو الفريق 01</span>
+                        <h3>Eng. Beesan Abutouq</h3>
+                        <p>الرقم الجامعي: 1230819</p><p class="skills" dir="ltr">Python · C · Java · SQL · Power BI · Machine Learning</p>
+                        <span class="view-profile">عرض الملف <b>←</b></span>
+                    </div>
+                </a>
+
+
+                <!-- Sara - Right -->
+                <a class="member-card" href="sara.html">
+
+                    <div class="portrait-placeholder portrait-pink">
+                        <img src="images/sara.jpg"
+                             alt="Eng. Sara Elaiyan"
+                             style="width:100%; height:100%; object-fit:cover; display:block; border-radius:inherit;">
+                        <small>03</small>
+                    </div>
+
+                    <div class="member-info">
+                        <span class="member-label">عضو الفريق 03</span>
+                        <h3>Eng. Sara Elaiyan</h3>
+                        <p>الرقم الجامعي: 1241886</p><p class="skills" dir="ltr">C++ · Java · Python · Verilog · VLSI · LTspice · Networking</p>
+                        <span class="view-profile">عرض الملف <b>←</b></span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- HTTP Caching -->
+        <section class="section" id="caching">
+            <div class="section-heading">
+                <span class="eyebrow">معلومات في الشبكات</span>
+                <h2>التخزين المؤقت في <span class="gradient-text">HTTP</span></h2>
+                <p>ملخص خمسة مصطلحات من RFC 2616.</p>
+            </div>
+
+            <div class="cache-grid">
+                <article class="cache-card">
+                    <span class="cache-number">01</span>
+                    <h3>الذاكرة المؤقتة (Cache)</h3>
+                    <p>
+                        وسيلة تخزين تحتفظ بنسخ من الموارد
+                        المسترجعة سابقاً لتقليل زمن الاستجابة.
+                    </p>
+                </article>
+
+                <article class="cache-card">
+                    <span class="cache-number">02</span>
+                    <h3>قابل للتخزين (Cacheable)</h3>
+                    <p>
+                        استجابة يُسمح بتخزينها
+                        وإعادة استخدامها.
+                    </p>
+                </article>
+
+                <article class="cache-card">
+                    <span class="cache-number">03</span>
+                    <h3>الحداثة (Freshness)</h3>
+                    <p>
+                        تبيّن إن كان يمكن استخدام الاستجابة المخزنة
+                        دون الرجوع إلى الخادم الأصلي.
+                    </p>
+                </article>
+
+                <article class="cache-card">
+                    <span class="cache-number">04</span>
+                    <h3>انتهاء الصلاحية (Expiration)</h3>
+                    <p>
+                        يحدد الوقت الذي لا تعود بعده
+                        الاستجابة المخزنة حديثة.
+                    </p>
+                </article>
+
+                <article class="cache-card">
+                    <span class="cache-number">05</span>
+                    <h3>التحقق (Validation)</h3>
+                    <p>
+                        فحص صلاحية الاستجابة المخزنة
+                        قبل إعادة استخدامها.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- Learning Resource -->
+        <section class="resource-banner">
+            <div>
+                <span class="eyebrow">واصلوا التعلّم</span>
+                <h2>الفضول يبني <span class="gradient-text">المعرفة.</span></h2>
+                <p>تابعوا تعلّم Python وتطوير الويب.</p>
+            </div>
+
+            <a class="btn btn-primary"
+                href="https://www.w3schools.com/python/python_strings.asp"
+                target="_blank" rel="noopener noreferrer">
+                النصوص في Python ←
+            </a>
+        </section>
+
+    </main>
+
+
+    <!-- Member Profile Page: Beesan -->
+    
+
+
+    <!-- Member Profile Page: Bilasan -->
+    
+
+
+    <!-- Member Profile Page: Sara -->
+    
+
+
+    <!-- Project Details -->
+    
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <a href="#homePage" class="brand">
+            <span class="brand-icon">✦</span>
+            Net<span>Connect</span>
+        </a>
+
+        <p>ENCS3320 · شبكات الحاسوب · جامعة بيرزيت</p>
+
+        <p class="footer-small">
+            إعداد Eng. Beesan Abutouq, Eng. Bilasan Hajjaj,
+            and Eng. Sara Elaiyan · 2026/2027
+        </p>
+
+    </footer>
+
+
+    <!-- Page Navigation and Theme Script -->
+    <script>
+
+        const allPages = [
+            "homePage",
+            "beesanProfile",
+            "bilasanProfile",
+            "saraProfile",
+            "projectDetails"
+        ];
+
+        function hideAllPages() {
+            allPages.forEach(function (pageId) {
+                document.getElementById(pageId).hidden = true;
+            });
+        }
+
+        function showHome() {
+            hideAllPages();
+            document.getElementById("homePage").hidden = false;
+            window.scrollTo(0, 0);
+        }
+
+        function showProfile(member) {
+            hideAllPages();
+            document.getElementById(member + "Profile").hidden = false;
+            window.scrollTo(0, 0);
+        }
+
+
+        // Beesan's Projects
+        const projects = {
+
+            ml: {
+                category: "MACHINE LEARNING",
+                title: "ML Classification – PlayTennis",
+                description:
+                    "مشروع تعلّم آلة يستكشف خوارزميات التصنيف ويقارن أداءها.",
+                technologies:
+                    "Python, Scikit-learn, Pandas, and Matplotlib.",
+                overview:
+                    "يشمل شجرة قرار على بيانات PlayTennis، وGaussian Naive Bayes، وKNN على بيانات Iris، ومقارنة النماذج بمصفوفات الالتباس."
+            },
+
+            ds: {
+                category: "DATA STRUCTURES",
+                title: "Data Structures Projects",
+                description:
+                    "مجموعة مشاريع تطبّق هياكل البيانات والخوارزميات الأساسية.",
+                technologies:
+                    "C, AVL Trees, Hash Tables, Graphs, BFS, and Dijkstra's Algorithm.",
+                overview:
+                    "تشمل محاكي مراقبة جوية، ونظام تسجيل مساقات بأشجار AVL وجداول Hash، وإيجاد أقصر المسارات بين المدن."
+            },
+
+            os: {
+                category: "OPERATING SYSTEMS",
+                title: "Operating Systems Projects",
+                description:
+                    "مشاريع في مفاهيم أنظمة التشغيل والتزامن وتوزيع الموارد.",
+                technologies:
+                    "Java, Multithreading, Matrix Multiplication, and Banker's Algorithm.",
+                overview:
+                    "تشمل ضرب المصفوفات متعدد الخيوط مع تحليل الأداء، وتطبيق خوارزمية Banker."
+            },
+
+            db: {
+                category: "DATABASE SYSTEMS",
+                title: "Database Management System",
+                description:
+                    "تطبيق قاعدة بيانات بواجهة رسومية.",
+                technologies:
+                    "Java, JavaFX, FXML, DAO, and Controllers.",
+                overview:
+                    "يتضمن كيانات العميل والمنتج والمورّد والمستودع ضمن بنية منظمة."
+            }
+
+        };
+
+
+        function showProject(projectId) {
+
+            const project = projects[projectId];
+
+            if (!project) {
+                return;
+            }
+
+            hideAllPages();
+
+            document.getElementById("projectCategory").textContent =
+                project.category;
+
+            document.getElementById("projectTitle").textContent =
+                project.title;
+
+            document.getElementById("projectDescription").textContent =
+                project.description;
+
+            document.getElementById("projectTechnologies").textContent =
+                project.technologies;
+
+            document.getElementById("projectOverview").textContent =
+                project.overview;
+
+            document.getElementById("projectDetails").hidden = false;
+
+            window.scrollTo(0, 0);
+        }
+
+
+        // Light and Dark Mode
+        function applyTheme(theme) {
+
+            document.body.setAttribute("data-theme", theme);
+
+            const isDark = theme === "dark";
+
+            document.getElementById("themeIcon").textContent =
+                isDark ? "☀" : "☾";
+
+            document.getElementById("themeText").textContent =
+                isDark ? "الوضع الفاتح" : "الوضع الداكن";
+        }
+
+
+        function toggleTheme() {
+
+            const currentTheme =
+                document.body.getAttribute("data-theme") || "light";
+
+            const newTheme =
+                currentTheme === "light" ? "dark" : "light";
+
+            applyTheme(newTheme);
+
+            localStorage.setItem("preferredTheme", newTheme);
+        }
+
+
+        const savedTheme =
+            localStorage.getItem("preferredTheme") || "light";
+
+        applyTheme(savedTheme);
+
+    </script>
+
+</body>
+</html>

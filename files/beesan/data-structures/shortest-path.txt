@@ -1,0 +1,14 @@
+===== BFS Result =====
+Number of steps (cities visited): 1
+Total distance of BFS path: 150 km
+Jenin -> Nablus
+
+===== Dijkstra Result =====
+Shortest Path (Dijkstra):
+Jenin -> Burqin : 5 km
+Burqin -> Qabatiya : 8 km
+Qabatiya -> Zababdeh : 7 km
+Zababdeh -> Tubas : 12 km
+Tubas -> AlFar'a : 9 km
+AlFar'a -> Nablus : 18 km
+Total minimum cost: 59 km

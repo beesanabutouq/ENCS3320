@@ -1,0 +1,4 @@
+Sara Mahmoud#1223121#Computer Science#COMP242,Operating Systems,3,Fall 2024
+;
+Tareq Hasan#1233333#Business Administration#BUSA120,Marketing Principles,3,Spring 2025
+;

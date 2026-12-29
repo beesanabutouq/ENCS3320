@@ -1,0 +1,30 @@
+[2026-08-15 08:00:00] [INFO] [SESSION_1001] [admin] [192.168.1.10] [AUTH] - Successful login
+[2026-08-15 08:05:00] [INFO] [SESSION_1001] [admin] [192.168.1.10] [QUERY] - SELECT * FROM accounts
+[2026-08-15 08:06:00] [INFO] [SESSION_1001] [admin] [192.168.1.10] [TRANSACTION] - Deposit 500
+[2026-08-15 08:07:00] [INFO] [SESSION_1001] [admin] [192.168.1.10] [TRANSACTION] - Withdraw 100
+[2026-08-15 08:10:00] [INFO] [SESSION_1001] [admin] [192.168.1.10] [AUTH] - Logout
+
+[2026-08-15 09:00:00] [ERROR] [SESSION_2001] [sara] [203.0.113.55] [AUTH] - Failed login attempt for user root (invalid password)
+[2026-08-15 09:01:00] [ERROR] [SESSION_2002] [unknown] [203.0.113.55] [AUTH] - Failed login attempt for user root (invalid password)
+[2026-08-15 09:02:00] [ERROR] [SESSION_2003] [unknown] [203.0.113.55] [AUTH] - Failed login attempt for user root (invalid password)
+[2026-08-15 09:03:00] [ERROR] [SESSION_2004] [unknown] [198.51.100.20] [AUTH] - Failed login attempt for user admin (invalid password)
+[2026-08-15 09:04:00] [ERROR] [SESSION_2005] [unknown] [198.51.100.20] [AUTH] - Failed login attempt for user admin (invalid password)
+
+[2026-08-15 10:00:00] [INFO] [SESSION_3001] [teller01] [192.168.1.20] [AUTH] - Successful login
+[2026-08-15 10:05:00] [INFO] [SESSION_3001] [teller01] [192.168.1.20] [QUERY] - UPDATE accounts SET balance = 1000
+[2026-08-15 10:06:00] [INFO] [SESSION_3001] [teller01] [192.168.1.20] [QUERY] - INSERT INTO transactions VALUES
+[2026-08-15 10:07:00] [INFO] [SESSION_3001] [teller01] [192.168.1.20] [QUERY] - DELETE FROM temporary_records
+[2026-08-15 10:08:00] [WARNING] [SESSION_3001] [teller01] [192.168.1.20] [QUERY] - slow query took 5 seconds
+[2026-08-15 10:10:00] [WARNING] [SESSION_3001] [teller01] [192.168.1.20] [TRANSACTION] - Declined transaction
+[2026-08-15 10:12:00] [INFO] [SESSION_3001] [teller01] [192.168.1.20] [TRANSACTION] - Deposit 250.50
+[2026-08-15 10:15:00] [INFO] [SESSION_3001] [teller01] [192.168.1.20] [AUTH] - Logout
+
+[2026-08-15 11:00:00] [INFO] [SESSION_4001] [customer01] [192.168.1.30] [AUTH] - Successful login
+[2026-08-15 11:05:00] [INFO] [SESSION_4001] [customer01] [192.168.1.30] [QUERY] - SELECT balance FROM accounts
+[2026-08-15 11:06:00] [WARNING] [SESSION_4001] [customer01] [192.168.1.30] [QUERY] - Slow query took 250 ms
+[2026-08-15 11:10:00] [CRITICAL] [SESSION_4001] [customer01] [192.168.1.30] [TRANSACTION] - Transaction rollback due to system error
+[2026-08-15 11:15:00] [CRITICAL] [SESSION_4001] [customer01] [192.168.1.30] [BACKUP] - Backup failure: storage unavailable
+[2026-08-15 11:20:00] [INFO] [SESSION_4001] [customer01] [192.168.1.30] [AUTH] - Logout
+
+[2026-08-15 12:00:00] [INFO] [SESSION_5001] [manager] [192.168.1.40] [AUTH] - Successful login
+[2026-08-15 12:05:00] [INFO] [SESSION_5001] [manager] [192.168.1.40] [QUERY] - SELECT * FROM employees

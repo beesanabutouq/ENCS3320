@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENCS3320-My Simple Webserver 26/27</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#homePage" class="brand">
+            <span class="brand-icon">✦</span>
+            Net<span>Connect</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#homePage">Home</a>
+            <a href="#about">About</a>
+            <a href="#team">Our Team</a>
+            <a href="#caching">HTTP Caching</a>
+            <a href="main_ar.html">العربية</a>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" type="button"
+            aria-label="Toggle color theme" onclick="toggleTheme()">
+            <span id="themeIcon">☾</span>
+            <span id="themeText">Dark Mode</span>
+        </button>
+    </nav>
+
+
+    <!-- Main Home Page -->
+    <main id="homePage">
+
+        <!-- Hero -->
+        <header class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow"><img class="uni-logo" src="images/birzeit.png" alt="Birzeit University logo">BIRZEIT UNIVERSITY · ENCS3320 · 2026/2027</span>
+
+                <h1>
+                    <span class="welcome-text gradient-text">Welcome to our course</span>
+                    <span class="blue-text"><strong>Computer Networks, this is a Simple webserver</strong></span>
+                </h1>
+
+                
+
+                <p>
+                    Discover the world of computer networks through our
+                    Python-based web server project. Meet our team,
+                    explore our work, and learn more about web technologies.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#team" class="btn btn-primary">
+                        Meet Our Team <span>→</span>
+                    </a>
+                    <a href="#about" class="btn btn-outline">Explore Project</a>
+                </div>
+
+                <div class="hero-note">
+                    <span class="note-dot"></span>
+                    Built with Python Socket Programming
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <div class="art-center">
+                    <span>🌐</span>
+                    <strong>Connected</strong>
+                    <small>Through Networks</small>
+                </div>
+                <span class="floating-icon icon-one">✧</span>
+                <span class="floating-icon icon-two">⌘</span>
+                <span class="floating-icon icon-three">♡</span>
+            </div>
+        </header>
+
+
+        <!-- Project Overview -->
+        <section class="section" id="about">
+            <div class="section-heading">
+                <span class="eyebrow">ABOUT THE PROJECT</span>
+                <h2>Where Technology <span class="gradient-text">Connects</span></h2>
+                <p>
+                    A practical implementation of a web server using
+                    Python and TCP socket programming.
+                </p>
+            </div>
+
+            <div class="media-grid">
+                <img src="images/logo.png" alt="Network devices connected to a switch">
+                <img src="images/photo.jpg" alt="Server racks in a data center">
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">⌘</div>
+                    <h3>Socket Programming</h3>
+                    <p>
+                        Establishing TCP communication between clients
+                        and our Python web server.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">⇄</div>
+                    <h3>HTTP Communication</h3>
+                    <p>
+                        Receiving HTTP requests, processing paths,
+                        and returning appropriate HTTP responses.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">▧</div>
+                    <h3>Resource Handling</h3>
+                    <p>
+                        Serving HTML pages, CSS stylesheets, and image
+                        resources with appropriate content types.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- Team -->
+        <section class="section team-section" id="team">
+            <div class="section-heading">
+                <span class="eyebrow">THE PEOPLE BEHIND THE PROJECT</span>
+                <h2>Meet Our <span class="gradient-text">Team</span></h2>
+                <p>
+                    Three Computer Engineering students,
+                    one shared passion for technology.
+                </p>
+            </div>
+
+            <div class="team-grid">
+
+                <!-- Bilasan - Left -->
+                <a class="member-card" href="bilasan.html">
+
+                    <div class="portrait-placeholder portrait-lavender">
+                        <img src="images/bilasan.png"
+                             alt="Eng. Bilasan Hajjaj"
+                             style="width:100%; height:100%; object-fit:cover; display:block; border-radius:inherit;">
+                        <small>02</small>
+                    </div>
+
+                    <div class="member-info">
+                        <span class="member-label">TEAM MEMBER 02</span>
+                        <h3>Eng. Bilasan Hajjaj</h3>
+                        <p>Student ID: 1242442</p><p class="skills" dir="ltr">Networking · C/C++ · Java · Python · Verilog · VLSI</p>
+                        <span class="view-profile">View Profile <b>→</b></span>
+                    </div>
+                </a>
+
+
+                <!-- Beesan - Center -->
+                <a class="member-card" href="beesan.html">
+
+                    <div class="portrait-placeholder portrait-blue">
+                        <img src="images/beesan.jpg"
+                             alt="Eng. Beesan Abutouq"
+                             style="width:100%; height:100%; object-fit:cover; display:block; border-radius:inherit;">
+                        <small>01</small>
+                    </div>
+
+                    <div class="member-info">
+                        <span class="member-label">TEAM MEMBER 01</span>
+                        <h3>Eng. Beesan Abutouq</h3>
+                        <p>Student ID: 1230819</p><p class="skills" dir="ltr">Python · C · Java · SQL · Power BI · Machine Learning</p>
+                        <span class="view-profile">View Profile <b>→</b></span>
+                    </div>
+                </a>
+
+
+                <!-- Sara - Right -->
+                <a class="member-card" href="sara.html">
+
+                    <div class="portrait-placeholder portrait-pink">
+                        <img src="images/sara.jpg"
+                             alt="Eng. Sara Elaiyan"
+                             style="width:100%; height:100%; object-fit:cover; display:block; border-radius:inherit;">
+                        <small>03</small>
+                    </div>
+
+                    <div class="member-info">
+                        <span class="member-label">TEAM MEMBER 03</span>
+                        <h3>Eng. Sara Elaiyan</h3>
+                        <p>Student ID: 1241886</p><p class="skills" dir="ltr">C++ · Java · Python · Verilog · VLSI · LTspice · Networking</p>
+                        <span class="view-profile">View Profile <b>→</b></span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- HTTP Caching -->
+        <section class="section" id="caching">
+            <div class="section-heading">
+                <span class="eyebrow">NETWORKING KNOWLEDGE</span>
+                <h2>HTTP <span class="gradient-text">Caching</span></h2>
+                <p>A summary of five cache terms from RFC 2616.</p>
+            </div>
+
+            <div class="cache-grid">
+                <article class="cache-card">
+                    <span class="cache-number">01</span>
+                    <h3>Cache</h3>
+                    <p>
+                        A storage mechanism that keeps copies of previously
+                        retrieved resources to reduce response time.
+                    </p>
+                </article>
+
+                <article class="cache-card">
+                    <span class="cache-number">02</span>
+                    <h3>Cacheable</h3>
+                    <p>
+                        A response that is permitted to be stored
+                        and reused by a cache.
+                    </p>
+                </article>
+
+                <article class="cache-card">
+                    <span class="cache-number">03</span>
+                    <h3>Freshness</h3>
+                    <p>
+                        Indicates whether a cached response can be reused
+                        without checking with the origin server.
+                    </p>
+                </article>
+
+                <article class="cache-card">
+                    <span class="cache-number">04</span>
+                    <h3>Expiration</h3>
+                    <p>
+                        Defines the point at which a cached response
+                        is no longer considered fresh.
+                    </p>
+                </article>
+
+                <article class="cache-card">
+                    <span class="cache-number">05</span>
+                    <h3>Validation</h3>
+                    <p>
+                        Checks whether a stored response is still valid
+                        before the cache reuses it.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- Learning Resource -->
+        <section class="resource-banner">
+            <div>
+                <span class="eyebrow">KEEP EXPLORING</span>
+                <h2>Curiosity builds <span class="gradient-text">knowledge.</span></h2>
+                <p>Continue learning Python and web development.</p>
+            </div>
+
+            <a class="btn btn-primary"
+                href="https://www.w3schools.com/python/python_strings.asp"
+                target="_blank" rel="noopener noreferrer">
+                Python Strings →
+            </a>
+        </section>
+
+    </main>
+
+
+    <!-- Member Profile Page: Beesan -->
+    
+
+
+    <!-- Member Profile Page: Bilasan -->
+    
+
+
+    <!-- Member Profile Page: Sara -->
+    
+
+
+    <!-- Project Details -->
+    
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <a href="#homePage" class="brand">
+            <span class="brand-icon">✦</span>
+            Net<span>Connect</span>
+        </a>
+
+        <p>ENCS3320 · Computer Networks · Birzeit University</p>
+
+        <p class="footer-small">
+            Created by Eng. Beesan Abutouq, Eng. Bilasan Hajjaj,
+            and Eng. Sara Elaiyan · 2026/2027
+        </p>
+
+    </footer>
+
+
+    <!-- Page Navigation and Theme Script -->
+    <script>
+
+        const allPages = [
+            "homePage",
+            "beesanProfile",
+            "bilasanProfile",
+            "saraProfile",
+            "projectDetails"
+        ];
+
+        function hideAllPages() {
+            allPages.forEach(function (pageId) {
+                document.getElementById(pageId).hidden = true;
+            });
+        }
+
+        function showHome() {
+            hideAllPages();
+            document.getElementById("homePage").hidden = false;
+            window.scrollTo(0, 0);
+        }
+
+        function showProfile(member) {
+            hideAllPages();
+            document.getElementById(member + "Profile").hidden = false;
+            window.scrollTo(0, 0);
+        }
+
+
+        // Beesan's Projects
+        const projects = {
+
+            ml: {
+                category: "MACHINE LEARNING",
+                title: "ML Classification – PlayTennis",
+                description:
+                    "A machine learning project exploring classification algorithms and comparing their performance on datasets.",
+                technologies:
+                    "Python, Scikit-learn, Pandas, and Matplotlib.",
+                overview:
+                    "The project includes a Decision Tree classifier using the PlayTennis dataset, Gaussian Naive Bayes, K-Nearest Neighbors using the Iris dataset, and model comparison with confusion matrices."
+            },
+
+            ds: {
+                category: "DATA STRUCTURES",
+                title: "Data Structures Projects",
+                description:
+                    "A collection of projects implementing fundamental data structures and algorithms.",
+                technologies:
+                    "C, AVL Trees, Hash Tables, Graphs, BFS, and Dijkstra's Algorithm.",
+                overview:
+                    "The projects include an Airport Air Traffic Control Simulator, a Course Registration System using AVL Trees and Hash Tables, and finding shortest paths between cities using graph algorithms."
+            },
+
+            os: {
+                category: "OPERATING SYSTEMS",
+                title: "Operating Systems Projects",
+                description:
+                    "Projects exploring operating system concepts, concurrency, and resource allocation.",
+                technologies:
+                    "Java, Multithreading, Matrix Multiplication, and Banker's Algorithm.",
+                overview:
+                    "The work includes Multithreaded Matrix Multiplication with Performance Analysis and an implementation of the Banker's Algorithm."
+            },
+
+            db: {
+                category: "DATABASE SYSTEMS",
+                title: "Database Management System",
+                description:
+                    "A database application developed with a graphical user interface.",
+                technologies:
+                    "Java, JavaFX, FXML, DAO, and Controllers.",
+                overview:
+                    "The application includes Customer, Product, Supplier, and Warehouse entities, organized through a structured application architecture."
+            }
+
+        };
+
+
+        function showProject(projectId) {
+
+            const project = projects[projectId];
+
+            if (!project) {
+                return;
+            }
+
+            hideAllPages();
+
+            document.getElementById("projectCategory").textContent =
+                project.category;
+
+            document.getElementById("projectTitle").textContent =
+                project.title;
+
+            document.getElementById("projectDescription").textContent =
+                project.description;
+
+            document.getElementById("projectTechnologies").textContent =
+                project.technologies;
+
+            document.getElementById("projectOverview").textContent =
+                project.overview;
+
+            document.getElementById("projectDetails").hidden = false;
+
+            window.scrollTo(0, 0);
+        }
+
+
+        // Light and Dark Mode
+        function applyTheme(theme) {
+
+            document.body.setAttribute("data-theme", theme);
+
+            const isDark = theme === "dark";
+
+            document.getElementById("themeIcon").textContent =
+                isDark ? "☀" : "☾";
+
+            document.getElementById("themeText").textContent =
+                isDark ? "Light Mode" : "Dark Mode";
+        }
+
+
+        function toggleTheme() {
+
+            const currentTheme =
+                document.body.getAttribute("data-theme") || "light";
+
+            const newTheme =
+                currentTheme === "light" ? "dark" : "light";
+
+            applyTheme(newTheme);
+
+            localStorage.setItem("preferredTheme", newTheme);
+        }
+
+
+        const savedTheme =
+            localStorage.getItem("preferredTheme") || "light";
+
+        applyTheme(savedTheme);
+
+    </script>
+
+</body>
+</html>

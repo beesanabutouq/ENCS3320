@@ -1,0 +1,29 @@
+[2026-08-15 08:00:01] [INFO] [SESSION_1001] [admin] [192.168.1.10] [AUTH] - Successful login
+[2026-08-15 08:01:15] [INFO] [SESSION_1001] [admin] [192.168.1.10] [QUERY] - SELECT users table
+[2026-08-15 08:03:20] [WARNING] [SESSION_1001] [admin] [192.168.1.10] [QUERY] - Slow SELECT query, execution_time=850ms
+[2026-08-15 08:05:00] [INFO] [SESSION_1001] [admin] [192.168.1.10] [TRANSACTION] - Deposit amount=2500.00 USD
+[2026-08-15 08:07:00] [WARNING] [SESSION_1001] [admin] [192.168.1.10] [TRANSACTION] - Withdrawal amount=300.00 USD declined
+[2026-08-15 08:10:00] [INFO] [SESSION_1001] [admin] [192.168.1.10] [AUTH] - Logout
+
+[2026-08-15 09:00:00] [INFO] [SESSION_1002] [cashier] [192.168.1.20] [AUTH] - Successful login
+[2026-08-15 09:05:00] [INFO] [SESSION_1002] [cashier] [192.168.1.20] [QUERY] - UPDATE accounts SET balance=500
+[2026-08-15 09:10:00] [WARNING] [SESSION_1002] [cashier] [192.168.1.20] [QUERY] - Slow UPDATE query, took 1.2 seconds
+[2026-08-15 09:15:00] [INFO] [SESSION_1002] [cashier] [192.168.1.20] [TRANSACTION] - Withdrawal amount=125.50 USD
+[2026-08-15 09:20:00] [CRITICAL] [SESSION_1002] [cashier] [192.168.1.20] [TRANSACTION] - Transaction rollback due to system error
+[2026-08-15 09:25:00] [INFO] [SESSION_1002] [cashier] [192.168.1.20] [AUTH] - Logout
+
+[2026-08-15 10:00:00] [ERROR] [SESSION_1003] [unknown] [203.0.113.55] [AUTH] - Failed login attempt
+[2026-08-15 10:01:00] [ERROR] [SESSION_1004] [unknown] [203.0.113.55] [AUTH] - Failed login attempt
+[2026-08-15 10:02:00] [ERROR] [SESSION_1005] [unknown] [203.0.113.55] [AUTH] - Failed login attempt
+
+[2026-08-15 10:05:00] [INFO] [SESSION_1006] [teller] [192.168.1.30] [AUTH] - Successful login
+[2026-08-15 10:10:00] [INFO] [SESSION_1006] [teller] [192.168.1.30] [QUERY] - INSERT INTO transactions VALUES (100)
+[2026-08-15 10:15:00] [INFO] [SESSION_1006] [teller] [192.168.1.30] [TRANSACTION] - Deposit amount=1000.00 USD
+[2026-08-15 10:20:00] [ERROR] [SESSION_1006] [teller] [192.168.1.30] [TRANSACTION] - Withdrawal amount=50.00 USD declined
+[2026-08-15 10:25:00] [INFO] [SESSION_1006] [teller] [192.168.1.30] [AUTH] - Logout
+
+[2026-08-15 11:00:00] [CRITICAL] [SESSION_1007] [system] [192.168.1.40] [BACKUP] - Backup failure: storage unavailable
+[2026-08-15 11:05:00] [INFO] [SESSION_1007] [system] [192.168.1.40] [BACKUP] - Backup completed successfully
+
+THIS IS A MALFORMED LINE AND SHOULD BE SKIPPED
+

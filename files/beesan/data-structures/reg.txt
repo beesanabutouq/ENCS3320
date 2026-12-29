@@ -1,0 +1,20 @@
+Sara Mahmoud#1223121#Computer Science#COMP242#Operating Systems#3#Fall 2024
+Tareq Hasan#1233333#Business Administration#BUSA120#Marketing Principles#3#Spring 2025
+Lina Khalil#1245567#Electrical Engineering#EE201#Circuits I#4#Fall 2024
+Omar Fadi#1257788#Mechanical Engineering#ME105#Statics#3#Spring 2025
+Hana Samir#1268899#Computer Science#COMP101#Introduction to Programming#4#Fall 2024
+Youssef Adel#1279900#Business Administration#BUSA210#Financial Accounting#3#Spring 2025
+Maya Nabil#1281122#Civil Engineering#CE150#Surveying#3#Fall 2024
+Ali Kamal#1292233#Computer Science#COMP203#Data Structures#3#Spring 2025
+Rana Saeed#1303344#Electrical Engineering#EE305#Digital Systems#4#Fall 2024
+Khaled Omar#1314455#Mechanical Engineering#ME220#Thermodynamics#3#Spring 2025
+Fatima Ziad#1325566#Computer Science#COMP310#Database Systems#3#Fall 2024
+Adel Nour#1336677#Business Administration#BUSA330#Organizational Behavior#3#Spring 2025
+Nada Fawzi#1347788#Civil Engineering#CE250#Concrete Design#4#Fall 2024
+Omar Hisham#1358899#Computer Science#COMP350#Software Engineering#3#Spring 2025
+Layla Samir#1369900#Electrical Engineering#EE410#Power Systems#4#Fall 2024
+Rami Tarek#1371011#Mechanical Engineering#ME330#Fluid Mechanics#3#Spring 2025
+Dina Khaled#1382122#Computer Science#COMP420#Computer Networks#3#Fall 2024
+Yara Fadi#1393233#Business Administration#BUSA430#Marketing Strategies#3#Spring 2025
+Hassan Majid#1404344#Civil Engineering#CE350#Structural Analysis#4#Fall 2024
+Salma Nader#1415455#Computer Science#COMP430#Operating Systems II#3#Spring 2025

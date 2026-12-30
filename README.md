@@ -1,10 +1,10 @@
-# NetConnect | ENCS3320
+# NetConnect | ENCS3320 — Computer Networks
 
 A simple web project for ENCS3320.
 
 ## Visit the website
 
-[Open NetConnect](https://beesanabutouq.github.io/ENCS3320/main_en.html)
+[Open NetConnect](https://beesanabutouq.github.io/ENCS3320-Computer-Networks/main_en.html)
 
 ## Project files
 
